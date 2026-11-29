@@ -13,7 +13,12 @@ To sketch the given drawing with dimensions using fusion 360 tool.
   
 ## PROCEDURE
 <img width="647" height="568" alt="Screenshot 2026-11-27 161437" src="https://github.com/user-attachments/assets/197dbfbc-127e-4d6a-b5f7-3268ed0db3e5" />
- f
+ * Take xy plane
+ * Draw a vertical centreline
+ * Draw the circles using point
+ * Use tangent function to join the outer bigger circle with the main circle
+ * Use trim function to trim the remaining part of the bigger circles
+ * Finally mirror the sketch
 
 ## SKETCHS
 ![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
