@@ -23,10 +23,11 @@ To sketch the given drawing with dimensions using fusion 360 tool.
  * Finally mirror the sketch                                                                                                           
 
 ## SKETCHS
-![image](https://user-images.githubusercontent.com/113594316/198208087-87ed794e-5f1c-4583-82e0-f29699dfc305.png)
+<img width="966" height="532" alt="Screenshot 2026-11-27 161609" src="https://github.com/user-attachments/assets/c61d0d31-273a-4379-99f7-bee5e2dfe9f2" />
 
 ## OUTPUT
-<img width="966" height="532" alt="Screenshot 2026-11-27 161609" src="https://github.com/user-attachments/assets/c61d0d31-273a-4379-99f7-bee5e2dfe9f2" />
+<img width="860" height="603" alt="Screenshot 2026-11-30 152855" src="https://github.com/user-attachments/assets/7a463a6b-93b3-4c9a-a0a7-51f5a0a9282c" />
+
 
 
 ## RESULT
